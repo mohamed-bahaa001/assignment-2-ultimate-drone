@@ -680,61 +680,6 @@
   border-radius: 10px;
 }
 /* MEDIA  */
-@media screen and (max-width: 768px) {
-  .right-content ul {
-    display: none;
-  }
-  .nav-bar {
-    display: block;
-  }
-  .nav-content {
-    width: 100%;
-  }
-  .p-content {
-    flex-wrap: wrap;
-  }
-  .left-c img {
-    width: 100%;
-  }
-  .features-cont {
-    display: block;
-  }
-  .features-cont .f1 {
-    display: block;
-  }
-  .features-cont .f2 {
-    display: block;
-  }
-  .mdc {
-    width: 100%;
-  }
-  .explore-section {
-    display: block;
-  }
-  .feature1 {
-    width: 100%;
-  }
-  /* new */
-  .rev-cont .left-r {
-    width: 100%;
-    position: static;
-  }
-  .rev-cont .right-r {
-    width: 100%;
-  }
-  .right-r .comments .right-notfi {
-    display: none;
-  }
-  .rpc-item {
-    width: 100%;
-  }
-  .last-content .list1 {
-    width: 100%;
-  }
-  .last-section .copyrights-cash {
-    width: 100%;
-  }
-}
 @media screen and (max-width: 1023px) {
   .right-content ul {
     display: none;
