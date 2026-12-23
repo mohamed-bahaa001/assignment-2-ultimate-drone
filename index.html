@@ -7,6 +7,19 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
+    <script>
+document.addEventListener('contextmenu', e => e.preventDefault());
+
+document.addEventListener('keydown', e => {
+  const k = e.code;
+  if (
+    k === 'F12' ||
+    (e.ctrlKey && e.shiftKey && ['KeyI','KeyJ','KeyC'].includes(k)) ||
+    (e.metaKey && e.altKey && ['KeyI','KeyJ','KeyC'].includes(k)) ||
+    (e.ctrlKey && k === 'KeyU')
+  ) e.preventDefault();
+});
+</script>
     <!-- NavBar -->
     <div class="nav-bar">
       <div class="nav-content">
